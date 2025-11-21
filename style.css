@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+    overflow: hidden;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #653b2b;
+    color: white;
+
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 8px 16px 8px 8px;
+    color: black;
+    border-radius: 24px;
+    gap: 8px;
+}
+
+.input-icon {
+    background-color: #653b2b;
+    color: white;
+    width: 33px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-field {
+    width: 100%;
+    border: none;
+    background-color: transparent;
+}
+
+.input-field:focus {
+    outline: none;
+}
+
+.itens {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    margin-top: 12px;
+    background-color: white;
+    border-radius: 24px;
+    padding: 24px;
+    height: 170px;
+    width: 420px;
+    color: black;
+}
+
+.item {
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+}
+
+.Description {
+    display: flex;
+    flex-direction: column;
+    width: 270px;
+}
+
+.tittle {
+    font-size: 18px;
+    color: #333;
+}
+
+.subtittle {
+    font-size: 12px;
+    color: #666;
+}
+
+.item-img img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    /* as fotos não perdem a qualidade*/
+    border-radius: 8px;
+}
+
+#no_results {
+    display: none;
+    text-align: center;
+    margin-top: 12px;
+    background-color: white;
+    border-radius: 24px;
+    padding: 24px;
+    height: 70px;
+    width: 420px;
+    color: black;
+}
